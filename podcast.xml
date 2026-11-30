@@ -1,5 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Sat, 28 Nov 2026 05:19:43 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-11-28 · 恐慌退潮美债逼近5%，债弱金强与BTC破6万</title><itunes:title>【小方财经】2026-11-28 · 恐慌退潮美债逼近5%，债弱金强与BTC破6万</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Mon, 30 Nov 2026 05:17:26 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-11-30 · 千亿卖盘激战纳指年线，NVDA暂停东南亚交付</title><itunes:title>【小方财经】2026-11-30 · 千亿卖盘激战纳指年线，NVDA暂停东南亚交付</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+• 宏观脉搏：美联储步入议息静默期，旧金山联储研报叠加沃什市场锚定倾向缓和“复刻2018崩盘”担忧，本周聚焦高盛预警的千亿系统化抛压对决12月72%季节性胜率，纳指能否放量收复年线成试金石。
+• 资金风向：美元走强至104.33、10Y美债紧贴4.936%高位且WTI原油拉升至$84.29，COMEX黄金逆风微涨至$3,678.2尽显韧性而BTC承压跌破6万美元，紧盯10Y美债5.0%红线与VIX能否回落至20下方。
+
+🤖 【AI 与科技前沿】
+• NVDA合规重压与马斯克合并提速：英伟达全面暂停向东南亚四国交付服务器以配合云端算力监管，远期PE已压至15倍极值；同时SpaceX与特斯拉正式成立特别委员会筹备全股票合并，事件驱动弹性显著。
+• 开源新星 zhouxiaoka/autoclip（+557★）：零订阅费的本地优先AI视频切片平替，支持单链接一键生成多平台竖屏短片并原生内置MCP Server，印证垂直AI SaaS正被“本地工具+Agent插件”加速瓦解。
+
+💼 【持仓状态机与风控纪律】
+• 今日全新首发买点：SOFI（置信度86，最新收盘$13.37，RSI跌入26.9极度超卖且缩量止跌）触发极限超跌反弹信号，锁定首笔30%底仓$12.77、二档加仓$11.95、ATR硬止损$10.99；今日无新增财报冻结或超买止盈警报。
+
+📅 【盯盘日历与早安提醒】
+• 本周迎就业、监管与AI变现三重答辩：周二黄仁勋众议院闭门问询与华盛顿GTC、周中JOLTS/ADP及AWS与特斯拉股东大会、周四参议院听证会及Marvell/Salesforce等财报，周五迎11月非农（预期新增9万人）终极大考，落地前严守降杠杆纪律。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：TCEHY(待接$41.02/$38.8·止损$37.47)、NKE(待接$31.44/$29.4·止损$27.8)、ISRG(首仓已接·二档$404.12/止损$390.37)、MSFT(首仓已接·二档$442.83/止损$427.1)、NFLX(首仓已接·二档$53.96/止损$51.41)、ABNB(待接$177.72/$170.18·止损$161.42) ｜ 超买保护线：COST(移动止盈线$1052.37)、AZO(移动止盈线$3276.35)</description><itunes:summary>📌 【今日核心增量看点】
+• 宏观脉搏：美联储步入议息静默期，旧金山联储研报叠加沃什市场锚定倾向缓和“复刻2018崩盘”担忧，本周聚焦高盛预警的千亿系统化抛压对决12月72%季节性胜率，纳指能否放量收复年线成试金石。
+• 资金风向：美元走强至104.33、10Y美债紧贴4.936%高位且WTI原油拉升至$84.29，COMEX黄金逆风微涨至$3,678.2尽显韧性而BTC承压跌破6万美元，紧盯10Y美债5.0%红线与VIX能否回落至20下方。
+
+🤖 【AI 与科技前沿】
+• NVDA合规重压与马斯克合并提速：英伟达全面暂停向东南亚四国交付服务器以配合云端算力监管，远期PE已压至15倍极值；同时SpaceX与特斯拉正式成立特别委员会筹备全股票合并，事件驱动弹性显著。
+• 开源新星 zhouxiaoka/autoclip（+557★）：零订阅费的本地优先AI视频切片平替，支持单链接一键生成多平台竖屏短片并原生内置MCP Server，印证垂直AI SaaS正被“本地工具+Agent插件”加速瓦解。
+
+💼 【持仓状态机与风控纪律】
+• 今日全新首发买点：SOFI（置信度86，最新收盘$13.37，RSI跌入26.9极度超卖且缩量止跌）触发极限超跌反弹信号，锁定首笔30%底仓$12.77、二档加仓$11.95、ATR硬止损$10.99；今日无新增财报冻结或超买止盈警报。
+
+📅 【盯盘日历与早安提醒】
+• 本周迎就业、监管与AI变现三重答辩：周二黄仁勋众议院闭门问询与华盛顿GTC、周中JOLTS/ADP及AWS与特斯拉股东大会、周四参议院听证会及Marvell/Salesforce等财报，周五迎11月非农（预期新增9万人）终极大考，落地前严守降杠杆纪律。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：TCEHY(待接$41.02/$38.8·止损$37.47)、NKE(待接$31.44/$29.4·止损$27.8)、ISRG(首仓已接·二档$404.12/止损$390.37)、MSFT(首仓已接·二档$442.83/止损$427.1)、NFLX(首仓已接·二档$53.96/止损$51.41)、ABNB(待接$177.72/$170.18·止损$161.42) ｜ 超买保护线：COST(移动止盈线$1052.37)、AZO(移动止盈线$3276.35)</itunes:summary><itunes:subtitle>📌 【今日核心增量看点】
+• 宏观脉搏：美联储步入议息静默期，旧金山联储研报叠加沃什市场锚定倾向缓和“复刻2018崩盘”担忧，本周聚焦高盛预警的千亿系统化抛压对决12月72%季节性胜率，纳指能否放量收复年线成试金石。
+• 资金风向：美元走强</itunes:subtitle><pubDate>Mon, 30 Nov 2026 05:17:26 -0500</pubDate><guid isPermaLink="false">digest-2026-11-30</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-30.mp3" length="18262660" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>18:39</itunes:duration><itunes:episode>67</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-30.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-30.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-30.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-11-28 · 恐慌退潮美债逼近5%，债弱金强与BTC破6万</title><itunes:title>【小方财经】2026-11-28 · 恐慌退潮美债逼近5%，债弱金强与BTC破6万</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
 • 宏观脉搏：周五美股恐慌退潮（VIX 再降 11.16% 收报 23.81），但 10Y 美债收益率反抽冲上 4.936% 直逼 5.0% 大关，高息压力传导至周末加密市场引发全网约 10 万人爆仓、BTC 失守 6 万美元（报 $59,489.75）。
 • 资金风向：跨资产完成“债弱金强”换手——美元重返 104.01、TLT 近 5 日转跌至 $81.27，而 COMEX 黄金顶住高息与强美元逆风劲涨 3.75% 收报 $3,668.5/盎司（WTI 原油稳守 $83.08）；跨周防线紧盯 10Y 美债 5.0% 临界带、VIX 20 警戒线及 BTC $60,000 收复力度。
 

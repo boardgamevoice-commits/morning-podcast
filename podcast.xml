@@ -1,5 +1,38 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Mon, 30 Nov 2026 05:17:26 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-11-30 · 千亿卖盘激战纳指年线，NVDA暂停东南亚交付</title><itunes:title>【小方财经】2026-11-30 · 千亿卖盘激战纳指年线，NVDA暂停东南亚交付</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Tue, 01 Dec 2026 05:22:00 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-01 · 大摩弃NVDA选博通，AI反弹暗藏期权警告</title><itunes:title>【小方财经】2026-12-01 · 大摩弃NVDA选博通，AI反弹暗藏期权警告</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+• 宏观脉搏：美股月线长下影收官，隔夜纳指三连阳领涨1.45%、标普500重返年线，资金自高位防御股切回超跌AI科技；欧美11月制造业PMI双双走强至53.0且美国黑五线上消费创131亿美元纪录，部分对冲滞胀担忧。
+• 资金风向：抛债买股推升10年期美债收益率至4.923%逼近5.0%高压红线，美元微落至104.175、COMEX黄金报$3,673.3、BTC收复6万美元关口；但标普期权看跌偏度仍高居143上方，标普7,372点阻力与QQQ的660/646关键防线仍待放量确认。
+
+🤖 【AI 与科技前沿】
+• 算力换帅与 Anthropic 破百博弈：摩根士丹利将博通（目标价$505）取代英伟达列为半导体首选，谷歌放量涨逾7%，英伟达听证前划定“1%算力流向中国即断供”合规红线；Anthropic 借纳入MSCI指数飙涨15.86%首次收盘破百，却同步推迟下代模型预训练至2027年1月并临近12月15日首轮解禁考验。
+• 格密码量子论文震动安全圈与开源新进展：Anthropic 格密码量子算法论文触发 CIRG 紧急评估，倒逼安全社区重审后量子加密安全边际；同期 Cloudflare 开源结构化提取模型 Clairic 权重以降低企业 RAG 清洗成本，德州重启逾1,800个数据中心审批亦催化 AI 电力板块走强。
+
+💼 【持仓状态机与风控纪律】
+• 隔夜触价回溯：`ABNB` 盘中下探$175.52精准触及首仓$177.72完成30%底仓接针（二档加仓静候$170.18）；`AZO` 跌破移动止盈线$3,276.35（收报$3,266.23），按纪律锁利结案退出。
+• 今日全新首发买点：新发 `BAC`（双重共振置信度98，首仓$47.60 / 加仓$45.65 / 止损$44.65）与 `HOOD`（董事约1,500万美元现金自购共振，置信度91，首仓$66.19 / 加仓$61.26 / 止损$56.36）；今日无新增财报冻结或超买止盈警报，其余在途挂单静默守候。
+
+📅 【盯盘日历与早安提醒】
+• 今日（12/1）关注12月首日401K资金流对标普7,372点及纳指年线的考验，紧盯黄仁勋众议院闭门简报、GTC华盛顿大会及AWS年度大会开幕；本周后续聚焦12/3黄仁勋参议院公开听证会、Salesforce/Snowflake/Okta等软件与网安财报及美国非农就业报告，跨周前瞻12/9 FOMC议息与博通财报。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：TCEHY(待接$41.02/$38.8·止损$37.47)、NKE(待接$31.44/$29.4·止损$27.8)、ISRG(首仓已接·二档$404.12/止损$390.37)、MSFT(首仓已接·二档$442.83/止损$427.1)、NFLX(首仓已接·二档$53.96/止损$51.41)、SOFI(待接$12.77/$11.95·止损$10.99) ｜ 超买保护线：COST(移动止盈线$1052.37)</description><itunes:summary>📌 【今日核心增量看点】
+• 宏观脉搏：美股月线长下影收官，隔夜纳指三连阳领涨1.45%、标普500重返年线，资金自高位防御股切回超跌AI科技；欧美11月制造业PMI双双走强至53.0且美国黑五线上消费创131亿美元纪录，部分对冲滞胀担忧。
+• 资金风向：抛债买股推升10年期美债收益率至4.923%逼近5.0%高压红线，美元微落至104.175、COMEX黄金报$3,673.3、BTC收复6万美元关口；但标普期权看跌偏度仍高居143上方，标普7,372点阻力与QQQ的660/646关键防线仍待放量确认。
+
+🤖 【AI 与科技前沿】
+• 算力换帅与 Anthropic 破百博弈：摩根士丹利将博通（目标价$505）取代英伟达列为半导体首选，谷歌放量涨逾7%，英伟达听证前划定“1%算力流向中国即断供”合规红线；Anthropic 借纳入MSCI指数飙涨15.86%首次收盘破百，却同步推迟下代模型预训练至2027年1月并临近12月15日首轮解禁考验。
+• 格密码量子论文震动安全圈与开源新进展：Anthropic 格密码量子算法论文触发 CIRG 紧急评估，倒逼安全社区重审后量子加密安全边际；同期 Cloudflare 开源结构化提取模型 Clairic 权重以降低企业 RAG 清洗成本，德州重启逾1,800个数据中心审批亦催化 AI 电力板块走强。
+
+💼 【持仓状态机与风控纪律】
+• 隔夜触价回溯：`ABNB` 盘中下探$175.52精准触及首仓$177.72完成30%底仓接针（二档加仓静候$170.18）；`AZO` 跌破移动止盈线$3,276.35（收报$3,266.23），按纪律锁利结案退出。
+• 今日全新首发买点：新发 `BAC`（双重共振置信度98，首仓$47.60 / 加仓$45.65 / 止损$44.65）与 `HOOD`（董事约1,500万美元现金自购共振，置信度91，首仓$66.19 / 加仓$61.26 / 止损$56.36）；今日无新增财报冻结或超买止盈警报，其余在途挂单静默守候。
+
+📅 【盯盘日历与早安提醒】
+• 今日（12/1）关注12月首日401K资金流对标普7,372点及纳指年线的考验，紧盯黄仁勋众议院闭门简报、GTC华盛顿大会及AWS年度大会开幕；本周后续聚焦12/3黄仁勋参议院公开听证会、Salesforce/Snowflake/Okta等软件与网安财报及美国非农就业报告，跨周前瞻12/9 FOMC议息与博通财报。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：TCEHY(待接$41.02/$38.8·止损$37.47)、NKE(待接$31.44/$29.4·止损$27.8)、ISRG(首仓已接·二档$404.12/止损$390.37)、MSFT(首仓已接·二档$442.83/止损$427.1)、NFLX(首仓已接·二档$53.96/止损$51.41)、SOFI(待接$12.77/$11.95·止损$10.99) ｜ 超买保护线：COST(移动止盈线$1052.37)</itunes:summary><itunes:subtitle>📌 【今日核心增量看点】
+• 宏观脉搏：美股月线长下影收官，隔夜纳指三连阳领涨1.45%、标普500重返年线，资金自高位防御股切回超跌AI科技；欧美11月制造业PMI双双走强至53.0且美国黑五线上消费创131亿美元纪录，部分对冲滞胀担忧。</itunes:subtitle><pubDate>Tue, 01 Dec 2026 05:21:32 -0500</pubDate><guid isPermaLink="false">digest-2026-12-01</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-01.mp3" length="26825583" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>27:34</itunes:duration><itunes:episode>68</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-01.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-01.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-01.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-11-30 · 千亿卖盘激战纳指年线，NVDA暂停东南亚交付</title><itunes:title>【小方财经】2026-11-30 · 千亿卖盘激战纳指年线，NVDA暂停东南亚交付</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
 • 宏观脉搏：美联储步入议息静默期，旧金山联储研报叠加沃什市场锚定倾向缓和“复刻2018崩盘”担忧，本周聚焦高盛预警的千亿系统化抛压对决12月72%季节性胜率，纳指能否放量收复年线成试金石。
 • 资金风向：美元走强至104.33、10Y美债紧贴4.936%高位且WTI原油拉升至$84.29，COMEX黄金逆风微涨至$3,678.2尽显韧性而BTC承压跌破6万美元，紧盯10Y美债5.0%红线与VIX能否回落至20下方。
 
@@ -782,64 +815,4 @@
 📅 【今日重磅催化剂】
 • 中国央行明日落地超1000亿元互换便利（SFISF）操作；周二美国中期选举投票；本周苹果、AMD、高通等超130家标普500财报密集披露及周五10月非农就业报告。</itunes:summary><itunes:subtitle>📌 【今日一分钟核心看点】
 • 宏观水温：恐慌指数报26.1（恐慌），10年期美债收益率逼近4.93%倒逼市场严审AI资本开支ROI；周一早盘纳指期货超跌反弹涨超1%，沪指重上3600点、恒科涨超2%。
-• 避险共振：金价企稳报3907.8</itunes:subtitle><pubDate>Mon, 02 Nov 2026 09:33:12 -0400</pubDate><guid isPermaLink="false">digest-2026-11-02</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-02.mp3" length="10245424" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>10:20</itunes:duration><itunes:episode>42</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-02.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-02.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-11-01 · 晨间内参：全球宏观与美股多空深度博弈</title><itunes:title>【小方财经】2026-11-01 · 晨间内参：全球宏观与美股多空深度博弈</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日一分钟核心看点】
-• 宏观水温：CNN情绪指数跌至26.2恐慌区，VIX飙升12.91%至19.42；10年期美债收益率高悬4.929%，叠加美中期选举与WTI原油高位（$104.12），全球科技股显著承压。
-• 避险共振：呈分化轮动态势，黄金ETF（GLD 5日-3.27%）受高利率压制获利回吐，长端美债（TLT +0.20%）承接避险买盘企稳，美元指数（101.96）高位横盘。
-• 多空分歧：空方聚焦高利率与AI巨额资本开支回报隐忧，视美联储停止紧缩为唯一见底信号；多方依托中国资本市场政策底与亚洲存储芯片硬业绩坚守算力主线。
-
-🤖 【AI 前沿与开源精选】
-• Meta Muse与算力基建：Muse上线36天破900万下载引爆24小时云端虚拟机Agent竞赛，10倍算力消耗倒逼村田豪掷1万亿日元扩产MLCC并锁定底层硬件红利。
-• thedotmack/claude-mem（及mattpocock/skills）：前者通过AI语义压缩攻克Coding Agent跨会话失忆与Token爆炸痛点；后者标准化封装.agents技能树以消除复杂工程幻觉。
-
-💼 【聚焦标的与量化买卖点】
-• MSFT（微软，兼顾TSM/GOOG/TCEHY）：绝佳双重共振买点（98分），当前价$521.91，第一建仓位$512.91，加仓位$495.30，防守止损$484.40（TSM现价$406.13，建仓$398.65/止损$361.18；GOOG现价$278.22，建仓$267.54/止损$241.89）。
-• 防守预警：HD（家得宝）与MCD（麦当劳）触发严重超买预警（RSI&gt;81），逢高分批止盈20%~30%锁利，止盈保护线分别上移至$321.53与$248.01。
-
-📅 【今日重磅催化剂】
-• 周一中国央行与证监会资本市场政策双会（优化回购增持再贷款）、周二美国中期选举决战、本周苹果与AMD财报大考、周五美国非农就业报告（NFP）。</description><itunes:summary>📌 【今日一分钟核心看点】
-• 宏观水温：CNN情绪指数跌至26.2恐慌区，VIX飙升12.91%至19.42；10年期美债收益率高悬4.929%，叠加美中期选举与WTI原油高位（$104.12），全球科技股显著承压。
-• 避险共振：呈分化轮动态势，黄金ETF（GLD 5日-3.27%）受高利率压制获利回吐，长端美债（TLT +0.20%）承接避险买盘企稳，美元指数（101.96）高位横盘。
-• 多空分歧：空方聚焦高利率与AI巨额资本开支回报隐忧，视美联储停止紧缩为唯一见底信号；多方依托中国资本市场政策底与亚洲存储芯片硬业绩坚守算力主线。
-
-🤖 【AI 前沿与开源精选】
-• Meta Muse与算力基建：Muse上线36天破900万下载引爆24小时云端虚拟机Agent竞赛，10倍算力消耗倒逼村田豪掷1万亿日元扩产MLCC并锁定底层硬件红利。
-• thedotmack/claude-mem（及mattpocock/skills）：前者通过AI语义压缩攻克Coding Agent跨会话失忆与Token爆炸痛点；后者标准化封装.agents技能树以消除复杂工程幻觉。
-
-💼 【聚焦标的与量化买卖点】
-• MSFT（微软，兼顾TSM/GOOG/TCEHY）：绝佳双重共振买点（98分），当前价$521.91，第一建仓位$512.91，加仓位$495.30，防守止损$484.40（TSM现价$406.13，建仓$398.65/止损$361.18；GOOG现价$278.22，建仓$267.54/止损$241.89）。
-• 防守预警：HD（家得宝）与MCD（麦当劳）触发严重超买预警（RSI&gt;81），逢高分批止盈20%~30%锁利，止盈保护线分别上移至$321.53与$248.01。
-
-📅 【今日重磅催化剂】
-• 周一中国央行与证监会资本市场政策双会（优化回购增持再贷款）、周二美国中期选举决战、本周苹果与AMD财报大考、周五美国非农就业报告（NFP）。</itunes:summary><itunes:subtitle>📌 【今日一分钟核心看点】
-• 宏观水温：CNN情绪指数跌至26.2恐慌区，VIX飙升12.91%至19.42；10年期美债收益率高悬4.929%，叠加美中期选举与WTI原油高位（$104.12），全球科技股显著承压。
-• 避险共振：呈分化</itunes:subtitle><pubDate>Sun, 01 Nov 2026 06:10:04 -0400</pubDate><guid isPermaLink="false">digest-2026-11-01</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-01.mp3" length="12406691" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>12:35</itunes:duration><itunes:episode>41</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-01.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-01.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-10-31 · 晨间内参：全球宏观与美股多空深度博弈</title><itunes:title>【小方财经】2026-10-31 · 晨间内参：全球宏观与美股多空深度博弈</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日一分钟核心看点】
-• 宏观水温：恐慌指数跌至26.2（恐慌），受科技巨头财报暴雷、粘性PCE通胀及伊朗封锁海峡警告冲击，周五纳指重挫2.86%、标普跌1.82%、费半暴跌7.2%。
-• 避险共振：金跌(-3.29%)债稳美元平，呈去杠杆挤压下的存量博弈胶着态，交易员抛黄金补科技股保证金，资金涌入原油($104.12)与医药防御板块。
-• 多空分歧：空方审判云巨头举债CapEx致自由现金流转负（指数空头创10年极值）；多方博弈11月回购重启及SPX 7500点/QQQ 680美元强支撑超跌反抽。
-
-🤖 【AI 前沿与开源精选】
-• thedotmack/claude-mem：自动捕获并AI压缩跨会话操作上下文，彻底解决Claude Code与OpenClaw等编程Agent跨会话“失忆”痛点。
-• Gemini 4 Carbon与光电并购：谷歌新模型强悍代码与挖洞能力引发传统软件股踩踏；Marvell拟百亿收购Lumentum打通“芯片+光学”闭环破局内存延迟瓶颈。
-
-💼 【聚焦标的与量化买卖点】
-• 谷歌 (GOOG)：极限超跌反弹买点（RSI 13.3，云业务增108%），当前价 $278.22，第一建仓位 $267.09，加仓位 $275.35，防守止损 $264.67。
-• 防守预警：麦当劳(MCD)/家得宝(HD) 严重超买逢高止盈（RSI超81），建议锁定20%-30%利润并将防守线上移至$243.33/$306.90；英特尔(INTC)指引崩盘严控止损$55.24切勿重仓接刀。
-
-📅 【今日重磅催化剂】
-• 周日（11月1日）伊朗对霍尔木兹海峡油轮反制措施生效；下周迎美国中期选举（周二）、10月非农就业，及周一盘后苹果(AAPL)与Palantir(PLTR)重磅财报。</description><itunes:summary>📌 【今日一分钟核心看点】
-• 宏观水温：恐慌指数跌至26.2（恐慌），受科技巨头财报暴雷、粘性PCE通胀及伊朗封锁海峡警告冲击，周五纳指重挫2.86%、标普跌1.82%、费半暴跌7.2%。
-• 避险共振：金跌(-3.29%)债稳美元平，呈去杠杆挤压下的存量博弈胶着态，交易员抛黄金补科技股保证金，资金涌入原油($104.12)与医药防御板块。
-• 多空分歧：空方审判云巨头举债CapEx致自由现金流转负（指数空头创10年极值）；多方博弈11月回购重启及SPX 7500点/QQQ 680美元强支撑超跌反抽。
-
-🤖 【AI 前沿与开源精选】
-• thedotmack/claude-mem：自动捕获并AI压缩跨会话操作上下文，彻底解决Claude Code与OpenClaw等编程Agent跨会话“失忆”痛点。
-• Gemini 4 Carbon与光电并购：谷歌新模型强悍代码与挖洞能力引发传统软件股踩踏；Marvell拟百亿收购Lumentum打通“芯片+光学”闭环破局内存延迟瓶颈。
-
-💼 【聚焦标的与量化买卖点】
-• 谷歌 (GOOG)：极限超跌反弹买点（RSI 13.3，云业务增108%），当前价 $278.22，第一建仓位 $267.09，加仓位 $275.35，防守止损 $264.67。
-• 防守预警：麦当劳(MCD)/家得宝(HD) 严重超买逢高止盈（RSI超81），建议锁定20%-30%利润并将防守线上移至$243.33/$306.90；英特尔(INTC)指引崩盘严控止损$55.24切勿重仓接刀。
-
-📅 【今日重磅催化剂】
-• 周日（11月1日）伊朗对霍尔木兹海峡油轮反制措施生效；下周迎美国中期选举（周二）、10月非农就业，及周一盘后苹果(AAPL)与Palantir(PLTR)重磅财报。</itunes:summary><itunes:subtitle>📌 【今日一分钟核心看点】
-• 宏观水温：恐慌指数跌至26.2（恐慌），受科技巨头财报暴雷、粘性PCE通胀及伊朗封锁海峡警告冲击，周五纳指重挫2.86%、标普跌1.82%、费半暴跌7.2%。
-• 避险共振：金跌(-3.29%)债稳美元平，呈</itunes:subtitle><pubDate>Sat, 31 Oct 2026 21:32:19 -0400</pubDate><guid isPermaLink="false">digest-2026-10-31</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-10-31.mp3" length="32125589" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>33:07</itunes:duration><itunes:episode>40</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-10-31.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-10-31.srt" type="application/x-subrip" language="zh-cn" /></item></channel></rss>
+• 避险共振：金价企稳报3907.8</itunes:subtitle><pubDate>Mon, 02 Nov 2026 09:33:12 -0400</pubDate><guid isPermaLink="false">digest-2026-11-02</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-02.mp3" length="10245424" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>10:20</itunes:duration><itunes:episode>42</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-02.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-11-02.srt" type="application/x-subrip" language="zh-cn" /></item></channel></rss>

@@ -1,5 +1,36 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Tue, 01 Dec 2026 05:22:00 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-01 · 大摩弃NVDA选博通，AI反弹暗藏期权警告</title><itunes:title>【小方财经】2026-12-01 · 大摩弃NVDA选博通，AI反弹暗藏期权警告</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Wed, 02 Dec 2026 05:15:18 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-02 · 美债破5%标普6连阳，黄仁勋作证与巴菲特谢幕</title><itunes:title>【小方财经】2026-12-02 · 美债破5%标普6连阳，黄仁勋作证与巴菲特谢幕</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+• 宏观脉搏：标普500涨0.81%斩获6连阳、纳指涨1.31%逼近年线（24,826），强劲JOLTS与ISM制造业数据虽锁死下周FOMC加息，资金仍加速撤离防御股回流科技；同期巴菲特以96岁高龄谢幕，大空头Burry反手狙击AAPL、COST等10只高估值蓝筹。
+• 资金风向：10Y美债正式破5%报5.054%、美元走强至104.738，BTC失守6万而COMEX黄金逆风涨至$3,647.8，叠加STT GDC贷款推迟印证AI信贷收紧；防线紧盯VIX 17–18强支撑与20.5反抽警戒线，及标普7,430–7,450、QQQ 680–700高位阻力区。
+
+🤖 【AI 与科技前沿】
+• 英伟达质询与巨头资本博弈：黄仁勋国会闭门作证力主对华划红线有限供货，并携手SpaceX发布太空服务器KyberGalaxy、联手Cerebras（收涨17%）加速推理；同期马斯克冲刺特斯拉与SpaceX 3.5万亿全股票合并（12月31日死线），但MRVL、CRDO等算力财报出现“微超即抛”分化。
+• Amazon Ergo 开源与低息发债协同：亚马逊发布主打极速高性价比的开放权重模型Amazon Ergo引爆开发者社区（HN 1,481赞），直击企业级私有部署与推理降本痛点，配合时隔26年重启130亿美元低息可转债形成软硬协同；DeepMind亦发布癌症疗法模型CellGemma。
+
+💼 【持仓状态机与风控纪律】
+• 今日全新首发买点（无新增止盈与财报冻结）：新增3只现金流护城河龙头首仓信号——MCD（置信度98，双重共振）首仓 $266.06 / 加仓 $253.91 / 硬止损 $248.32；TCEHY（置信度94，RSI 23极限超跌）首仓 $43.10 / 加仓 $41.43 / 硬止损 $40.03；AMZN（置信度90，生命线企稳）首仓 $259.47 / 加仓 $246.65 / 硬止损 $237.15。
+
+📅 【盯盘日历与早安提醒】
+• 今日聚焦英伟达首席律师国会闭门质询，盘面紧盯10Y美债5.05%、VIX 20.5及纳指24,826年线得失；明日（12月3日）迎参议院英伟达公开听证会与特斯拉年度股东大会（聚焦合并线索与Optimus商业化进度）双重催化，下周12月9日FOMC议息重点博弈点阵图与鹰派措辞边际变化。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：ISRG(首仓已接·二档$404.12/止损$390.37)、MSFT(首仓已接·二档$442.83/止损$427.1)、NFLX(首仓已接·二档$53.96/止损$51.41)、ABNB(首仓已接·二档$170.18/止损$161.42)、SOFI(待接$12.77/$11.95·止损$10.99)、BAC(待接$47.6/$45.65·止损$44.65) ｜ 超买保护线：COST(移动止盈线$1052.37)</description><itunes:summary>📌 【今日核心增量看点】
+• 宏观脉搏：标普500涨0.81%斩获6连阳、纳指涨1.31%逼近年线（24,826），强劲JOLTS与ISM制造业数据虽锁死下周FOMC加息，资金仍加速撤离防御股回流科技；同期巴菲特以96岁高龄谢幕，大空头Burry反手狙击AAPL、COST等10只高估值蓝筹。
+• 资金风向：10Y美债正式破5%报5.054%、美元走强至104.738，BTC失守6万而COMEX黄金逆风涨至$3,647.8，叠加STT GDC贷款推迟印证AI信贷收紧；防线紧盯VIX 17–18强支撑与20.5反抽警戒线，及标普7,430–7,450、QQQ 680–700高位阻力区。
+
+🤖 【AI 与科技前沿】
+• 英伟达质询与巨头资本博弈：黄仁勋国会闭门作证力主对华划红线有限供货，并携手SpaceX发布太空服务器KyberGalaxy、联手Cerebras（收涨17%）加速推理；同期马斯克冲刺特斯拉与SpaceX 3.5万亿全股票合并（12月31日死线），但MRVL、CRDO等算力财报出现“微超即抛”分化。
+• Amazon Ergo 开源与低息发债协同：亚马逊发布主打极速高性价比的开放权重模型Amazon Ergo引爆开发者社区（HN 1,481赞），直击企业级私有部署与推理降本痛点，配合时隔26年重启130亿美元低息可转债形成软硬协同；DeepMind亦发布癌症疗法模型CellGemma。
+
+💼 【持仓状态机与风控纪律】
+• 今日全新首发买点（无新增止盈与财报冻结）：新增3只现金流护城河龙头首仓信号——MCD（置信度98，双重共振）首仓 $266.06 / 加仓 $253.91 / 硬止损 $248.32；TCEHY（置信度94，RSI 23极限超跌）首仓 $43.10 / 加仓 $41.43 / 硬止损 $40.03；AMZN（置信度90，生命线企稳）首仓 $259.47 / 加仓 $246.65 / 硬止损 $237.15。
+
+📅 【盯盘日历与早安提醒】
+• 今日聚焦英伟达首席律师国会闭门质询，盘面紧盯10Y美债5.05%、VIX 20.5及纳指24,826年线得失；明日（12月3日）迎参议院英伟达公开听证会与特斯拉年度股东大会（聚焦合并线索与Optimus商业化进度）双重催化，下周12月9日FOMC议息重点博弈点阵图与鹰派措辞边际变化。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：ISRG(首仓已接·二档$404.12/止损$390.37)、MSFT(首仓已接·二档$442.83/止损$427.1)、NFLX(首仓已接·二档$53.96/止损$51.41)、ABNB(首仓已接·二档$170.18/止损$161.42)、SOFI(待接$12.77/$11.95·止损$10.99)、BAC(待接$47.6/$45.65·止损$44.65) ｜ 超买保护线：COST(移动止盈线$1052.37)</itunes:summary><itunes:subtitle>📌 【今日核心增量看点】
+• 宏观脉搏：标普500涨0.81%斩获6连阳、纳指涨1.31%逼近年线（24,826），强劲JOLTS与ISM制造业数据虽锁死下周FOMC加息，资金仍加速撤离防御股回流科技；同期巴菲特以96岁高龄谢幕，大空头Bu</itunes:subtitle><pubDate>Wed, 02 Dec 2026 05:15:18 -0500</pubDate><guid isPermaLink="false">digest-2026-12-02</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-02.mp3" length="17175716" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>17:32</itunes:duration><itunes:episode>69</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-02.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-02.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-02.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-12-01 · 大摩弃NVDA选博通，AI反弹暗藏期权警告</title><itunes:title>【小方财经】2026-12-01 · 大摩弃NVDA选博通，AI反弹暗藏期权警告</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
 • 宏观脉搏：美股月线长下影收官，隔夜纳指三连阳领涨1.45%、标普500重返年线，资金自高位防御股切回超跌AI科技；欧美11月制造业PMI双双走强至53.0且美国黑五线上消费创131亿美元纪录，部分对冲滞胀担忧。
 • 资金风向：抛债买股推升10年期美债收益率至4.923%逼近5.0%高压红线，美元微落至104.175、COMEX黄金报$3,673.3、BTC收复6万美元关口；但标普期权看跌偏度仍高居143上方，标普7,372点阻力与QQQ的660/646关键防线仍待放量确认。
 

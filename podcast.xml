@@ -1,5 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Tue, 08 Dec 2026 05:16:21 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-08 · 特斯拉并购告吹，NVDA探底与AI债市警报</title><itunes:title>【小方财经】2026-12-08 · 特斯拉并购告吹，NVDA探底与AI债市警报</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Wed, 09 Dec 2026 05:09:45 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-09 · FOMC决战NVDA交卷日，微软摊牌不卷AI</title><itunes:title>【小方财经】2026-12-09 · FOMC决战NVDA交卷日，微软摊牌不卷AI</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+• 宏观脉搏：隔夜三大指数缩量反抽（标普+0.48%、纳指+0.84%）但跌多涨少广度背离，高盛预警本周CTA买盘将从106亿骤降至12亿美元，豪宅商TOL业绩爆雷（-5.45%）印证高利率正向高端消费传导。
+• 资金风向：10Y美债紧贴5.004%阀门、美元报104.748、COMEX黄金微涨至$3,804.9/盎司（比特币+1.87%），但VIX今晨急升5.36%至23.0（稳居20.5警戒线上方），资金加码尾部保护，标普短线紧盯7,200点支撑与7,300点收复线。
+
+🤖 【AI 与科技前沿】
+• 巨头策略分化与筹码暗战：微软大涨近4%摊牌“拒绝模型军备竞赛”转向生态变现，Google连发Nano Banana 3与形式化验证工具Anneal；NVDA今夜10-Q大限曝董事会分歧，Anthropic在12月15日3.03亿股解禁前再遭美国五州联名阻击纳入纳指100。
+• 开源新星 magnitudedev/magnitude（+1,409★）：开源大模型异构推理引擎，可将模型权重自动切分并横跨GPU、内存与SSD协同运行，通吃Apple Silicon及日常Mac/PC，直击端侧大参数模型内存瓶颈。
+
+💼 【持仓状态机与风控纪律】
+• 隔夜触价回溯与财报冻结：UBER 隔夜下探$61.69，精准触达$62.15完成首笔30%底仓接针（最新收报$62.38，二档加仓静候$58.54）；COST（$1,085.86）距明日财报仅剩1日，维持冷静期硬风控冻结（严禁左侧裸买赌财报，存量仓可配Put对冲）；今日无新增买点及止盈警报，其余在途挂单静默守候。
+
+📅 【盯盘日历与早安提醒】
+• 美东今日迎三重重磅催化：下午美联储12月FOMC决议（25bp加息已高度计价，核心看沃什前瞻指引）、今日截止NVDA 10-Q季报宽限期、盘后博通（AVGO）Q4财报（紧盯AI业务占比约62%下的毛利率走势）；明日迎好市多（COST）财报与冷静期解冻，下周跟踪Anthropic 12月15日解禁与21日入指博弈。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：SOFI(首仓已接·二档$11.95/止损$10.99)、BAC(首仓已接·二档$45.65/止损$44.65)、HOOD(待接$66.19/$61.26·止损$56.36)、MCD(待接$266.06/$253.91·止损$248.32)、TCEHY(首仓已接·二档$41.43/止损$40.03)、AMZN(首仓已接·二档$246.65/止损$237.15)</description><itunes:summary>📌 【今日核心增量看点】
+• 宏观脉搏：隔夜三大指数缩量反抽（标普+0.48%、纳指+0.84%）但跌多涨少广度背离，高盛预警本周CTA买盘将从106亿骤降至12亿美元，豪宅商TOL业绩爆雷（-5.45%）印证高利率正向高端消费传导。
+• 资金风向：10Y美债紧贴5.004%阀门、美元报104.748、COMEX黄金微涨至$3,804.9/盎司（比特币+1.87%），但VIX今晨急升5.36%至23.0（稳居20.5警戒线上方），资金加码尾部保护，标普短线紧盯7,200点支撑与7,300点收复线。
+
+🤖 【AI 与科技前沿】
+• 巨头策略分化与筹码暗战：微软大涨近4%摊牌“拒绝模型军备竞赛”转向生态变现，Google连发Nano Banana 3与形式化验证工具Anneal；NVDA今夜10-Q大限曝董事会分歧，Anthropic在12月15日3.03亿股解禁前再遭美国五州联名阻击纳入纳指100。
+• 开源新星 magnitudedev/magnitude（+1,409★）：开源大模型异构推理引擎，可将模型权重自动切分并横跨GPU、内存与SSD协同运行，通吃Apple Silicon及日常Mac/PC，直击端侧大参数模型内存瓶颈。
+
+💼 【持仓状态机与风控纪律】
+• 隔夜触价回溯与财报冻结：UBER 隔夜下探$61.69，精准触达$62.15完成首笔30%底仓接针（最新收报$62.38，二档加仓静候$58.54）；COST（$1,085.86）距明日财报仅剩1日，维持冷静期硬风控冻结（严禁左侧裸买赌财报，存量仓可配Put对冲）；今日无新增买点及止盈警报，其余在途挂单静默守候。
+
+📅 【盯盘日历与早安提醒】
+• 美东今日迎三重重磅催化：下午美联储12月FOMC决议（25bp加息已高度计价，核心看沃什前瞻指引）、今日截止NVDA 10-Q季报宽限期、盘后博通（AVGO）Q4财报（紧盯AI业务占比约62%下的毛利率走势）；明日迎好市多（COST）财报与冷静期解冻，下周跟踪Anthropic 12月15日解禁与21日入指博弈。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：SOFI(首仓已接·二档$11.95/止损$10.99)、BAC(首仓已接·二档$45.65/止损$44.65)、HOOD(待接$66.19/$61.26·止损$56.36)、MCD(待接$266.06/$253.91·止损$248.32)、TCEHY(首仓已接·二档$41.43/止损$40.03)、AMZN(首仓已接·二档$246.65/止损$237.15)</itunes:summary><itunes:subtitle>📌 【今日核心增量看点】
+• 宏观脉搏：隔夜三大指数缩量反抽（标普+0.48%、纳指+0.84%）但跌多涨少广度背离，高盛预警本周CTA买盘将从106亿骤降至12亿美元，豪宅商TOL业绩爆雷（-5.45%）印证高利率正向高端消费传导。
+• </itunes:subtitle><pubDate>Wed, 09 Dec 2026 05:09:45 -0500</pubDate><guid isPermaLink="false">digest-2026-12-09</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-09.mp3" length="15698842" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>15:59</itunes:duration><itunes:episode>75</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-09.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-09.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-09.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-12-08 · 特斯拉并购告吹，NVDA探底与AI债市警报</title><itunes:title>【小方财经】2026-12-08 · 特斯拉并购告吹，NVDA探底与AI债市警报</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
 • 宏观脉搏：美股“23×5”首个完整周一遇冷，标普500跌1.02%二次失守年线、纳指跌1.49%；BIS与彭博齐鸣AI债市信用及新云CapEx缩水警报，市场以92%–93%概率锁死明日加息25bp，大摩则逆势预判周三FOMC落地迎来反弹拐点。
 • 资金风向：黄金（$3,804.5）、长端美债与美元指数（104.839）三线走强触发极端避险共振，恐惧与贪婪指数跌至32.0、VIX高悬22.16；大摩将标普7,100–7,300点定性为关键支撑加仓区，资金紧盯10Y美债5.0%（现5.004%）与VIX 20.5两大阀门。
 

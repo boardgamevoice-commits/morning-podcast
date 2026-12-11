@@ -933,5 +933,18 @@
     "vtt_url": "episodes/morning_digest_2026-12-10.vtt",
     "srt_url": "episodes/morning_digest_2026-12-10.srt",
     "chapters_url": "episodes/morning_digest_2026-12-10.chapters.json"
+  },
+  {
+    "guid": "digest-2026-12-11",
+    "title": "【小方财经】2026-12-11 · VIX破27原油重挫，DeepSeek传2500亿美元IPO",
+    "description": "📌 【今日核心增量看点】\n• 宏观脉搏：VIX飙升至27.06且恐惧指数钉在24.1极度恐慌区，WTI原油重挫4.75%跌至$78.02缓释通胀焦虑，叠加Customers Bank支付中断压制加密与Fintech情绪，国内则定调健全资本市场稳市机制托底。\n• 资金风向：跨资产呈现“抛大宗与高波动、切美债与美元”的防御轮动（TLT、UUP近5日吸金，GLD回吐2.53%，COMEX金报$3,753），10年期美债收益率报4.929%，短线紧盯5.0%利率阀门与VIX收敛防线。\n\n🤖 【AI 与科技前沿】\n• DeepSeek传冲刺IPO与Agent安全战：市场传闻DeepSeek拟以2,500亿美元估值最早于2027年2月初递表重塑全球模型估值锚，企业端虽可轻松切换模型却仍留守Anthropic且纳德拉押注外部Agent治理；同期GitLab曝全量提示词注入、联邦警示Windows高危漏洞，谷歌Pixel 11率先落地开机级后量子校验。\n• GitHub开源双星：LangBot（+832星）原生打通全平台主流IM助力Agent直接进群干活；context-mode（+438星）通过本地沙箱隔离与FTS5检索最高削减99%上下文占用，直击Coding Agent长程Token爆炸痛点。\n\n💼 【持仓状态机与风控纪律】\n• 隔夜触价回溯与新信号：BAC触及$45.65完成二档深度加仓（收$45.32，严守$44.65硬止损），MSFT触及$445.56完成30%首笔底仓接针（收$441.60，二档静候$421.04）；IONQ（跌破$31.75收$30.02）与MMM（跌破$187.05收$184.46）触发移动止盈锁定利润结案。今日无新增买点，在途挂单静默守候，无新增财报冻结或防守警报。\n\n📅 【盯盘日历与早安提醒】\n• 周五迎美股“5天23小时”机制后首个周末，高压恐慌下谨防尾盘减仓与周日晚间薄流动性跳空，避免重仓裸奔过周末；盘中紧盯10Y美债5.0%阀门、WTI原油$78一线及支付中断/网安余波，并提前备战下周Anthropic流通盘解禁（12/15）与纳指100纳入（12/21）筹码窗口。\n\n📌 【在途仓位静默追踪（未触发新档位·口播不重复）】\n• 在途挂单/持仓防守：HOOD(待接$66.19/$61.26·止损$56.36)、MCD(待接$266.06/$253.91·止损$248.32)、TCEHY(首仓已接·二档$41.43/止损$40.03)、AMZN(首仓已接·二档$246.65/止损$237.15)、AMD(二档已接·止损$404.0)、AAPL(待接$338.53/$327.52·止损$320.31)",
+    "audio_url": "episodes/morning_digest_2026-12-11.mp3",
+    "audio_size": 22314659,
+    "duration": 1372.380023,
+    "pub_date": "2026-12-11T05:09:25.117575-05:00",
+    "episode_num": 77,
+    "vtt_url": "episodes/morning_digest_2026-12-11.vtt",
+    "srt_url": "episodes/morning_digest_2026-12-11.srt",
+    "chapters_url": "episodes/morning_digest_2026-12-11.chapters.json"
   }
 ]

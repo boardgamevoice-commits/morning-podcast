@@ -1,5 +1,36 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Thu, 10 Dec 2026 05:16:39 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-10 · 美联储转鹰撞上NVDA拆弹，CPI决战反弹</title><itunes:title>【小方财经】2026-12-10 · 美联储转鹰撞上NVDA拆弹，CPI决战反弹</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Fri, 11 Dec 2026 05:09:25 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-11 · VIX破27原油重挫，DeepSeek传2500亿美元IPO</title><itunes:title>【小方财经】2026-12-11 · VIX破27原油重挫，DeepSeek传2500亿美元IPO</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
+• 宏观脉搏：VIX飙升至27.06且恐惧指数钉在24.1极度恐慌区，WTI原油重挫4.75%跌至$78.02缓释通胀焦虑，叠加Customers Bank支付中断压制加密与Fintech情绪，国内则定调健全资本市场稳市机制托底。
+• 资金风向：跨资产呈现“抛大宗与高波动、切美债与美元”的防御轮动（TLT、UUP近5日吸金，GLD回吐2.53%，COMEX金报$3,753），10年期美债收益率报4.929%，短线紧盯5.0%利率阀门与VIX收敛防线。
+
+🤖 【AI 与科技前沿】
+• DeepSeek传冲刺IPO与Agent安全战：市场传闻DeepSeek拟以2,500亿美元估值最早于2027年2月初递表重塑全球模型估值锚，企业端虽可轻松切换模型却仍留守Anthropic且纳德拉押注外部Agent治理；同期GitLab曝全量提示词注入、联邦警示Windows高危漏洞，谷歌Pixel 11率先落地开机级后量子校验。
+• GitHub开源双星：LangBot（+832星）原生打通全平台主流IM助力Agent直接进群干活；context-mode（+438星）通过本地沙箱隔离与FTS5检索最高削减99%上下文占用，直击Coding Agent长程Token爆炸痛点。
+
+💼 【持仓状态机与风控纪律】
+• 隔夜触价回溯与新信号：BAC触及$45.65完成二档深度加仓（收$45.32，严守$44.65硬止损），MSFT触及$445.56完成30%首笔底仓接针（收$441.60，二档静候$421.04）；IONQ（跌破$31.75收$30.02）与MMM（跌破$187.05收$184.46）触发移动止盈锁定利润结案。今日无新增买点，在途挂单静默守候，无新增财报冻结或防守警报。
+
+📅 【盯盘日历与早安提醒】
+• 周五迎美股“5天23小时”机制后首个周末，高压恐慌下谨防尾盘减仓与周日晚间薄流动性跳空，避免重仓裸奔过周末；盘中紧盯10Y美债5.0%阀门、WTI原油$78一线及支付中断/网安余波，并提前备战下周Anthropic流通盘解禁（12/15）与纳指100纳入（12/21）筹码窗口。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：HOOD(待接$66.19/$61.26·止损$56.36)、MCD(待接$266.06/$253.91·止损$248.32)、TCEHY(首仓已接·二档$41.43/止损$40.03)、AMZN(首仓已接·二档$246.65/止损$237.15)、AMD(二档已接·止损$404.0)、AAPL(待接$338.53/$327.52·止损$320.31)</description><itunes:summary>📌 【今日核心增量看点】
+• 宏观脉搏：VIX飙升至27.06且恐惧指数钉在24.1极度恐慌区，WTI原油重挫4.75%跌至$78.02缓释通胀焦虑，叠加Customers Bank支付中断压制加密与Fintech情绪，国内则定调健全资本市场稳市机制托底。
+• 资金风向：跨资产呈现“抛大宗与高波动、切美债与美元”的防御轮动（TLT、UUP近5日吸金，GLD回吐2.53%，COMEX金报$3,753），10年期美债收益率报4.929%，短线紧盯5.0%利率阀门与VIX收敛防线。
+
+🤖 【AI 与科技前沿】
+• DeepSeek传冲刺IPO与Agent安全战：市场传闻DeepSeek拟以2,500亿美元估值最早于2027年2月初递表重塑全球模型估值锚，企业端虽可轻松切换模型却仍留守Anthropic且纳德拉押注外部Agent治理；同期GitLab曝全量提示词注入、联邦警示Windows高危漏洞，谷歌Pixel 11率先落地开机级后量子校验。
+• GitHub开源双星：LangBot（+832星）原生打通全平台主流IM助力Agent直接进群干活；context-mode（+438星）通过本地沙箱隔离与FTS5检索最高削减99%上下文占用，直击Coding Agent长程Token爆炸痛点。
+
+💼 【持仓状态机与风控纪律】
+• 隔夜触价回溯与新信号：BAC触及$45.65完成二档深度加仓（收$45.32，严守$44.65硬止损），MSFT触及$445.56完成30%首笔底仓接针（收$441.60，二档静候$421.04）；IONQ（跌破$31.75收$30.02）与MMM（跌破$187.05收$184.46）触发移动止盈锁定利润结案。今日无新增买点，在途挂单静默守候，无新增财报冻结或防守警报。
+
+📅 【盯盘日历与早安提醒】
+• 周五迎美股“5天23小时”机制后首个周末，高压恐慌下谨防尾盘减仓与周日晚间薄流动性跳空，避免重仓裸奔过周末；盘中紧盯10Y美债5.0%阀门、WTI原油$78一线及支付中断/网安余波，并提前备战下周Anthropic流通盘解禁（12/15）与纳指100纳入（12/21）筹码窗口。
+
+📌 【在途仓位静默追踪（未触发新档位·口播不重复）】
+• 在途挂单/持仓防守：HOOD(待接$66.19/$61.26·止损$56.36)、MCD(待接$266.06/$253.91·止损$248.32)、TCEHY(首仓已接·二档$41.43/止损$40.03)、AMZN(首仓已接·二档$246.65/止损$237.15)、AMD(二档已接·止损$404.0)、AAPL(待接$338.53/$327.52·止损$320.31)</itunes:summary><itunes:subtitle>📌 【今日核心增量看点】
+• 宏观脉搏：VIX飙升至27.06且恐惧指数钉在24.1极度恐慌区，WTI原油重挫4.75%跌至$78.02缓释通胀焦虑，叠加Customers Bank支付中断压制加密与Fintech情绪，国内则定调健全资本市</itunes:subtitle><pubDate>Fri, 11 Dec 2026 05:09:25 -0500</pubDate><guid isPermaLink="false">digest-2026-12-11</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-11.mp3" length="22314659" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>22:52</itunes:duration><itunes:episode>77</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-11.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-11.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-11.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-12-10 · 美联储转鹰撞上NVDA拆弹，CPI决战反弹</title><itunes:title>【小方财经】2026-12-10 · 美联储转鹰撞上NVDA拆弹，CPI决战反弹</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>📌 【今日核心增量看点】
 • 宏观脉搏：美联储 12:0 全票加息 25bp 至 4.00%–4.25%，2027 年点阵图中值骤升至 4.6%（隐含明年再加 2 次）且暗示可能淡出点阵图，美股盘中跳水后尾盘翻红（标普 +0.01%、纳指 +0.16%），但均未能收复年线。
 • 资金风向：10 年期美债收益率回落 -1.34% 跌破 5.0% 阀门至 4.937%，美元微升至 104.808，黄金暂失 $3,800 报 $3,784.8，比特币回吐谷歌量子辟谣涨幅重挫 -5.12% 至 $47,841；VIX 仍踞 21.42 高位，标普短线以年线收复为多空分水岭。
 

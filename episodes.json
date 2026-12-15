@@ -972,5 +972,18 @@
     "vtt_url": "episodes/morning_digest_2026-12-14.vtt",
     "srt_url": "episodes/morning_digest_2026-12-14.srt",
     "chapters_url": "episodes/morning_digest_2026-12-14.chapters.json"
+  },
+  {
+    "guid": "digest-2026-12-15",
+    "title": "【小方财经】2026-12-15 · Anthropic解禁日，NVDA超卖迎买点",
+    "description": "📌 【今日核心增量看点】\n• 宏观脉搏：CNN恐慌指数钉死23.9（极度恐慌）、VIX收窄至23.79但仍高于20.5健康阈值，中低端消费裂痕（Dave & Buster's亏损扩大、麦当劳加盟商设备升级内耗）与军工重启MQ-9产线、410亿美元医药大并购呈现结构性分化。\n• 资金风向：5日维度延续“弃黄金（GLD）买美债（TLT）与美元（UUP）”格局，10Y美债回落至4.859%，但DXY逼近106.0关口压制BTC失守4.5万美元，日内紧盯DXY 106.0、10Y美债5.0%与VIX 20.5防线。\n\n🤖 【AI 与科技前沿】\n• 模型闪电战与端侧博弈：DeepSeek上线DeepSeek-v4.1-Flash-1214登顶HN，OpenAI携Skydive与GPT-6.3 Astra多模态实测刷屏社区，同期高通下代手机旗舰芯片被曝按笔记本架构设计，直面移动端功耗与散热考题。\n• GitHub 开源双星：HeyGen开源hyperframes（+1,514★）实现“写HTML直渲MP4”让Coding Agent接管剪辑，free-claude-code（+496★）提供合规免费算力路由聚合，直击开发者Token成本痛点。\n\n💼 【持仓状态机与风控纪律】\n• 隔夜触价回溯：BAC盘中下探$44.20精准触达$44.27，完成首笔30%底仓接针成交，二档深度加仓静守$42.67。\n• 今日全新首发买点（共2只，无新增止盈/财报冻结）：COST（解除财报静默双重共振）首仓$1,018.45 / 加仓$958.47 / 止损$937.38；NVDA（RSI 18.7极限超卖）首仓$118.06 / 加仓$110.39 / 止损$101.56。\n\n📅 【盯盘日历与早安提醒】\n• 今日（12月15日）Anthropic 3.03亿股解禁正式到期，重点观察其对AI估值锚与纳指科技风偏的边际冲击；同步紧盯DXY 106.0阻力、BTC失守$45,000后的情绪传导、OpenAI/DeepSeek实测反馈，以及COST（$1,018.45）与NVDA（$118.06）首仓接针机会。\n\n📌 【在途仓位静默追踪（未触发新档位·口播不重复）】\n• 在途挂单/持仓防守：AAPL(首仓已接·二档$327.52/止损$320.31)、UBER(首仓已接·二档$58.54/止损$55.41)、MSFT(首仓已接·二档$421.04/止损$406.33) ｜ 超买保护线：META(移动止盈线$654.5)、PLTR(移动止盈线$169.93)",
+    "audio_url": "episodes/morning_digest_2026-12-15.mp3",
+    "audio_size": 17984440,
+    "duration": 1102.020023,
+    "pub_date": "2026-12-15T05:08:52.792777-05:00",
+    "episode_num": 80,
+    "vtt_url": "episodes/morning_digest_2026-12-15.vtt",
+    "srt_url": "episodes/morning_digest_2026-12-15.srt",
+    "chapters_url": "episodes/morning_digest_2026-12-15.chapters.json"
   }
 ]

@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Tue, 22 Dec 2026 05:12:39 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-22 · 美债破5%拖累期指，Claude新政引抵制</title><itunes:title>【小方财经】2026-12-22 · 美债破5%拖累期指，Claude新政引抵制</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>💼 【今日操作点位】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Wed, 23 Dec 2026 05:11:49 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2026-12-23 · 芯片管制立法重创费半，标普下调NVDA评级</title><itunes:title>【小方财经】2026-12-23 · 芯片管制立法重创费半，标普下调NVDA评级</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>💼 【今日操作点位】
+• 警戒：PLTR超买止盈线$199.0
+• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) AMD(移盈$496.2) IONQ(移盈$31.56) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) AZO(待$2855.4) PYPL(待$51.39)
+
+📌 【宏观脉搏】
+• 众院331:0通过芯片管制法案且消费者信心骤降至92.2，隔夜纳指跌1.08%、费半重挫4.57%，标普跌0.42%，今晨期指微稳。
+• 10年美债守5.011%且短端紧缩升温，美元微升至106.27，黄金涨至3619.8美元，WTI原油跌3.15%至81.68。
+
+🤖 【AI 与科技】
+• 标普降NVDA评级至AA-；OpenAI新模型GPT-ADA自主优化代码使MI355X性价比翻倍，冲击CUDA护城河。
+• 三星等延存储长协至7年，Anthropic发Claude 5.6；英伟达开源代理NOCA日涨2518星。
+
+📅 【今日日历】
+• 美东08:30公布美国核心PCE月率（预期0.2%）及Q3 GDP终值（预期4.3%），今日无重磅财报。</description><itunes:summary>💼 【今日操作点位】
+• 警戒：PLTR超买止盈线$199.0
+• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) AMD(移盈$496.2) IONQ(移盈$31.56) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) AZO(待$2855.4) PYPL(待$51.39)
+
+📌 【宏观脉搏】
+• 众院331:0通过芯片管制法案且消费者信心骤降至92.2，隔夜纳指跌1.08%、费半重挫4.57%，标普跌0.42%，今晨期指微稳。
+• 10年美债守5.011%且短端紧缩升温，美元微升至106.27，黄金涨至3619.8美元，WTI原油跌3.15%至81.68。
+
+🤖 【AI 与科技】
+• 标普降NVDA评级至AA-；OpenAI新模型GPT-ADA自主优化代码使MI355X性价比翻倍，冲击CUDA护城河。
+• 三星等延存储长协至7年，Anthropic发Claude 5.6；英伟达开源代理NOCA日涨2518星。
+
+📅 【今日日历】
+• 美东08:30公布美国核心PCE月率（预期0.2%）及Q3 GDP终值（预期4.3%），今日无重磅财报。</itunes:summary><itunes:subtitle>💼 【今日操作点位】
+• 警戒：PLTR超买止盈线$199.0
+• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损</itunes:subtitle><pubDate>Wed, 23 Dec 2026 05:11:49 -0500</pubDate><guid isPermaLink="false">digest-2026-12-23</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-23.mp3" length="12821234" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>13:00</itunes:duration><itunes:episode>87</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-23.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-23.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2026-12-23.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2026-12-22 · 美债破5%拖累期指，Claude新政引抵制</title><itunes:title>【小方财经】2026-12-22 · 美债破5%拖累期指，Claude新政引抵制</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>💼 【今日操作点位】
 • 今日无触价与新买点，在途仓位继续按纪律防守。
 • 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) META(移盈$654.5) PLTR(移盈$169.9) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) AMD(移盈$496.2) IONQ(移盈$31.56) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) 等17只
 

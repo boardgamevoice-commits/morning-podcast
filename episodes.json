@@ -1063,5 +1063,18 @@
     "vtt_url": "episodes/morning_digest_2026-12-22.vtt",
     "srt_url": "episodes/morning_digest_2026-12-22.srt",
     "chapters_url": "episodes/morning_digest_2026-12-22.chapters.json"
+  },
+  {
+    "guid": "digest-2026-12-23",
+    "title": "【小方财经】2026-12-23 · 芯片管制立法重创费半，标普下调NVDA评级",
+    "description": "💼 【今日操作点位】\n• 警戒：PLTR超买止盈线$199.0\n• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) AMD(移盈$496.2) IONQ(移盈$31.56) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) AZO(待$2855.4) PYPL(待$51.39)\n\n📌 【宏观脉搏】\n• 众院331:0通过芯片管制法案且消费者信心骤降至92.2，隔夜纳指跌1.08%、费半重挫4.57%，标普跌0.42%，今晨期指微稳。\n• 10年美债守5.011%且短端紧缩升温，美元微升至106.27，黄金涨至3619.8美元，WTI原油跌3.15%至81.68。\n\n🤖 【AI 与科技】\n• 标普降NVDA评级至AA-；OpenAI新模型GPT-ADA自主优化代码使MI355X性价比翻倍，冲击CUDA护城河。\n• 三星等延存储长协至7年，Anthropic发Claude 5.6；英伟达开源代理NOCA日涨2518星。\n\n📅 【今日日历】\n• 美东08:30公布美国核心PCE月率（预期0.2%）及Q3 GDP终值（预期4.3%），今日无重磅财报。",
+    "audio_url": "episodes/morning_digest_2026-12-23.mp3",
+    "audio_size": 12821234,
+    "duration": 779.628005,
+    "pub_date": "2026-12-23T05:11:49.004496-05:00",
+    "episode_num": 87,
+    "vtt_url": "episodes/morning_digest_2026-12-23.vtt",
+    "srt_url": "episodes/morning_digest_2026-12-23.srt",
+    "chapters_url": "episodes/morning_digest_2026-12-23.chapters.json"
   }
 ]

@@ -1076,5 +1076,18 @@
     "vtt_url": "episodes/morning_digest_2026-12-23.vtt",
     "srt_url": "episodes/morning_digest_2026-12-23.srt",
     "chapters_url": "episodes/morning_digest_2026-12-23.chapters.json"
+  },
+  {
+    "guid": "digest-2026-12-24",
+    "title": "【小方财经】2026-12-24 · 核心PCE升温美债破5%，AI大单带飞美股",
+    "description": "💼 【今日操作点位】\n• 触发：AMD破移动止盈$496.2｜IONQ破移动止盈$31.56\n• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) AZO(待$2855.4) PYPL(待$51.39)\n\n📌 【宏观脉搏】\n• 标普涨0.82%、纳指涨1.14%重返年线，今晨期指微涨；11月核心PCE升至3.4%、Q3 GDP达4.3%，韧性缓解衰退担忧。\n• 10年美债升至5.028%，1月加息概率达85%；金涨1.36%、油微跌但霍尔木兹油轮触雷添变数，避险ETF遭撤离。\n\n🤖 【AI 与科技】\n• NVDA涨4.36%，传SpaceX拟购2500亿美元芯片且星舰首现双回收；Anthropic大涨10.92%重回2万亿美元市值。\n• 26B推理模型Neutrino-2压至4.8GB登热榜；开源项目ui-ux-pro-max-skill日增1249星。\n\n📅 【今日日历】\n• 无重磅数据财报；美股今日美东13:00提前休市；麻州洪水预警持续至25日10:00 EST，注意防范内涝。",
+    "audio_url": "episodes/morning_digest_2026-12-24.mp3",
+    "audio_size": 14593061,
+    "duration": 890.268005,
+    "pub_date": "2026-12-24T05:11:24.395598-05:00",
+    "episode_num": 88,
+    "vtt_url": "episodes/morning_digest_2026-12-24.vtt",
+    "srt_url": "episodes/morning_digest_2026-12-24.srt",
+    "chapters_url": "episodes/morning_digest_2026-12-24.chapters.json"
   }
 ]

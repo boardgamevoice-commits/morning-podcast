@@ -1089,5 +1089,18 @@
     "vtt_url": "episodes/morning_digest_2026-12-24.vtt",
     "srt_url": "episodes/morning_digest_2026-12-24.srt",
     "chapters_url": "episodes/morning_digest_2026-12-24.chapters.json"
+  },
+  {
+    "guid": "digest-2026-12-25",
+    "title": "【小方财经】2026-12-25 · 标普看涨8330点，开源AI华盛顿反击",
+    "description": "💼 【今日操作点位】\n• 今日无触价与新买点，在途仓位继续按纪律防守。\n• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) AZO(待$2855.4) PYPL(待$51.39)\n\n📌 【宏观脉搏】\n• 平安夜美股收涨，道指+0.86%、标普+0.71%、纳指+0.63%；投行予2027标普均值8330点，今年回购望达1.2万亿美元。\n• 10年美债稳于5.028%，美元回落0.29%助黄金涨0.78%至3646.7美元，原油微跌，资金撤离避险ETF转向Risk-On。\n\n🤖 【AI 与科技】\n• 开源AI阵营赴华盛顿游说反击监管；同时上游anacron爆出潜伏一年后门、AirDrop现零点击漏洞，底层安全警报连发。\n• 科研团队指Opus静默删减蛋白质微调数据；Google开源Gemini演示库demolab，轻量Agent工具pi亦登热榜。\n\n📅 【今日日历】\n• 今日无重磅新增日程，欧美主要交易所因圣诞节全天休市。",
+    "audio_url": "episodes/morning_digest_2026-12-25.mp3",
+    "audio_size": 10855276,
+    "duration": 656.892018,
+    "pub_date": "2026-12-25T05:08:38.257536-05:00",
+    "episode_num": 89,
+    "vtt_url": "episodes/morning_digest_2026-12-25.vtt",
+    "srt_url": "episodes/morning_digest_2026-12-25.srt",
+    "chapters_url": "episodes/morning_digest_2026-12-25.chapters.json"
   }
 ]

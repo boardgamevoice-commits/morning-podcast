@@ -1102,5 +1102,18 @@
     "vtt_url": "episodes/morning_digest_2026-12-25.vtt",
     "srt_url": "episodes/morning_digest_2026-12-25.srt",
     "chapters_url": "episodes/morning_digest_2026-12-25.chapters.json"
+  },
+  {
+    "guid": "digest-2026-12-26",
+    "title": "【小方财经】2026-12-26 · 机构押注AI削减开支，川普确认签芯片法案",
+    "description": "💼 【今日操作点位】\n• 今日无触价与新买点，在途仓位继续按纪律防守。\n• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0) MMM(待$174.6) KO(待$91.46) TCEHY(待$42.72) AZO(待$2855.4) PYPL(待$51.39)\n\n📌 【宏观脉搏】\n• 圣诞周标普涨0.71%、纳指涨0.63%，但美银调查56%机构押注AI砍开支，川普确认签芯片法案，中方评估稀土反制。\n• 10Y美债稳于5.028%，美元回落至106.06，黄金涨至$3646.7、BTC站稳$48828，VIX回落至14.82。\n\n🤖 【AI 与科技】\n• 多家中企反制限制Claude调用，Anthropic转而押注1亿美元生物学验证；英伟达开源nano-code2video将代码转3D场景。\n• GitHub热榜dsh-Go支持手机调度多编码Agent；阿里开源混合架构代码审查工具open-code-review。\n\n📅 【今日日历】\n• 今日无重磅新增日程（周六欧美市场全天休市，静待下周一重开）。",
+    "audio_url": "episodes/morning_digest_2026-12-26.mp3",
+    "audio_size": 17263980,
+    "duration": 1057.020023,
+    "pub_date": "2026-12-26T05:10:27.716003-05:00",
+    "episode_num": 90,
+    "vtt_url": "episodes/morning_digest_2026-12-26.vtt",
+    "srt_url": "episodes/morning_digest_2026-12-26.srt",
+    "chapters_url": "episodes/morning_digest_2026-12-26.chapters.json"
   }
 ]

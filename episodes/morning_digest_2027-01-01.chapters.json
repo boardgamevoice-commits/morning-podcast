@@ -1,0 +1,21 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "早盘破题与宏观脉搏"
+    },
+    {
+      "startTime": 365.12,
+      "title": "AI与科技前沿增量"
+    },
+    {
+      "startTime": 612.6,
+      "title": "持仓点位速报"
+    },
+    {
+      "startTime": 658.81,
+      "title": "今日盯盘日历与提醒"
+    }
+  ]
+}

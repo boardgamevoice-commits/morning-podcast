@@ -1180,5 +1180,18 @@
     "vtt_url": "episodes/morning_digest_2027-01-01.vtt",
     "srt_url": "episodes/morning_digest_2027-01-01.srt",
     "chapters_url": "episodes/morning_digest_2027-01-01.chapters.json"
+  },
+  {
+    "guid": "digest-2027-01-02",
+    "title": "【小方财经】2027-01-02 · 美以突袭伊朗暂避能源，周一迎战事大考",
+    "description": "💼 【今日操作点位】\n• 今日无触价与新买点，在途仓位继续按纪律防守。\n• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0) XYZ(待$69.82)\n\n📌 【宏观脉搏】\n• 美股元旦叠加周末休市，休市前标普/纳指期指大跌逾2.3%；美以2日突袭伊朗159个目标但暂避能源设施，周一开盘直面地缘跳空博弈。\n• 美债5.20%、美元107.45，资金单边回流美元；法德利差扩至145bps，美铜税2028年翻倍至30%推升伦铜破1.3万美元。\n\n🤖 【AI 与科技】\n• 微软发布原生3D生成模型TRELLIS.3登顶HN；开发者热议“反AI锁定”，2027年加速转向多模型路由与可切换架构。\n• Rust开源项目nv-uefi-unlocker单日涨1564星，可从UEFI底层解锁NVIDIA消费卡特性。\n\n📅 【今日日历】\n• 美东09:00（北京22:00）特朗普讲话，紧盯对伊表态；美股周末休市，下周一1月4日首开。",
+    "audio_url": "episodes/morning_digest_2027-01-02.mp3",
+    "audio_size": 18725785,
+    "duration": 1148.316032,
+    "pub_date": "2027-01-02T05:09:47.081933-05:00",
+    "episode_num": 96,
+    "vtt_url": "episodes/morning_digest_2027-01-02.vtt",
+    "srt_url": "episodes/morning_digest_2027-01-02.srt",
+    "chapters_url": "episodes/morning_digest_2027-01-02.chapters.json"
   }
 ]

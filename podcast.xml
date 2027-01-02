@@ -1,5 +1,33 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Fri, 01 Jan 2027 05:27:07 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2027-01-01 · 美债破5.2%铜关税生效，Grok 5破局</title><itunes:title>【小方财经】2027-01-01 · 美债破5.2%铜关税生效，Grok 5破局</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>💼 【今日操作点位】
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>小方财经 · Morning Finance</title><description>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</description><itunes:summary>聚焦全球宏观异动，深挖美股多空博弈。每日清晨为您提炼事实去重、观点碰撞、点位风控拉满的早间第一手财金综合内参。车载通勤，开盘前必听。</itunes:summary><itunes:subtitle>每日清晨全球宏观异动、AI产业突破与持仓量化风控内参</itunes:subtitle><language>zh-cn</language><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><lastBuildDate>Sat, 02 Jan 2027 05:09:47 -0500</lastBuildDate><generator>Antigravity Podcast Engine 2.0</generator><atom:link href="https://boardgamevoice-commits.github.io/morning-podcast/podcast.xml" rel="self" type="application/rss+xml" /><itunes:type>episodic</itunes:type><itunes:author>小方</itunes:author><itunes:owner><itunes:name>小方</itunes:name><itunes:email>boardgamevoice@gmail.com</itunes:email></itunes:owner><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:category text="News"><itunes:category text="Business News" /></itunes:category><itunes:explicit>false</itunes:explicit><item><title>【小方财经】2027-01-02 · 美以突袭伊朗暂避能源，周一迎战事大考</title><itunes:title>【小方财经】2027-01-02 · 美以突袭伊朗暂避能源，周一迎战事大考</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>💼 【今日操作点位】
+• 今日无触价与新买点，在途仓位继续按纪律防守。
+• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0) XYZ(待$69.82)
+
+📌 【宏观脉搏】
+• 美股元旦叠加周末休市，休市前标普/纳指期指大跌逾2.3%；美以2日突袭伊朗159个目标但暂避能源设施，周一开盘直面地缘跳空博弈。
+• 美债5.20%、美元107.45，资金单边回流美元；法德利差扩至145bps，美铜税2028年翻倍至30%推升伦铜破1.3万美元。
+
+🤖 【AI 与科技】
+• 微软发布原生3D生成模型TRELLIS.3登顶HN；开发者热议“反AI锁定”，2027年加速转向多模型路由与可切换架构。
+• Rust开源项目nv-uefi-unlocker单日涨1564星，可从UEFI底层解锁NVIDIA消费卡特性。
+
+📅 【今日日历】
+• 美东09:00（北京22:00）特朗普讲话，紧盯对伊表态；美股周末休市，下周一1月4日首开。</description><itunes:summary>💼 【今日操作点位】
+• 今日无触价与新买点，在途仓位继续按纪律防守。
+• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0) XYZ(待$69.82)
+
+📌 【宏观脉搏】
+• 美股元旦叠加周末休市，休市前标普/纳指期指大跌逾2.3%；美以2日突袭伊朗159个目标但暂避能源设施，周一开盘直面地缘跳空博弈。
+• 美债5.20%、美元107.45，资金单边回流美元；法德利差扩至145bps，美铜税2028年翻倍至30%推升伦铜破1.3万美元。
+
+🤖 【AI 与科技】
+• 微软发布原生3D生成模型TRELLIS.3登顶HN；开发者热议“反AI锁定”，2027年加速转向多模型路由与可切换架构。
+• Rust开源项目nv-uefi-unlocker单日涨1564星，可从UEFI底层解锁NVIDIA消费卡特性。
+
+📅 【今日日历】
+• 美东09:00（北京22:00）特朗普讲话，紧盯对伊表态；美股周末休市，下周一1月4日首开。</itunes:summary><itunes:subtitle>💼 【今日操作点位】
+• 今日无触价与新买点，在途仓位继续按纪律防守。
+• 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110</itunes:subtitle><pubDate>Sat, 02 Jan 2027 05:09:47 -0500</pubDate><guid isPermaLink="false">digest-2027-01-02</guid><enclosure url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2027-01-02.mp3" length="18725785" type="audio/mpeg" /><itunes:image href="https://boardgamevoice-commits.github.io/morning-podcast/cover.jpg" /><itunes:episodeType>full</itunes:episodeType><itunes:duration>19:08</itunes:duration><itunes:episode>96</itunes:episode><itunes:explicit>false</itunes:explicit><podcast:chapters url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2027-01-02.chapters.json" type="application/json+chapters" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2027-01-02.vtt" type="text/vtt" language="zh-cn" /><podcast:transcript url="https://boardgamevoice-commits.github.io/morning-podcast/episodes/morning_digest_2027-01-02.srt" type="application/x-subrip" language="zh-cn" /></item><item><title>【小方财经】2027-01-01 · 美债破5.2%铜关税生效，Grok 5破局</title><itunes:title>【小方财经】2027-01-01 · 美债破5.2%铜关税生效，Grok 5破局</itunes:title><link>https://boardgamevoice-commits.github.io/morning-podcast/</link><description>💼 【今日操作点位】
 • 新买：XYZ 买$69.82/加$67.03/损$64.61/目$74.50
 • 在途：MSFT(二档·损$406.3) BAC(首仓·加$42.67/损$41.71) COST(首仓·加$958.5/损$937.4) NVDA(首仓·加$110.4/损$101.6) AAPL(首仓·加$308.9/损$302.1) HOOD(首仓·加$61.26/损$56.36) UBER(首仓·加$55.43/损$52.94) HD(首仓·加$313.7/损$306.8) PLTR(移盈$199.0)
 
